@@ -34,17 +34,21 @@ This section assumes you have already created the demo project with subprocess w
 
 [[images/image1.png]]
 
+
 2. Right-click on the Tests folder in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next:
 
 [[images/image2.jpg]]
+
 
 3. Right-click on the activity to mock and select the option "Add Mock To Activity". 
 
 [[images/image6.jpg]]
 
+
 4. New "Tests" tab will get added after selecting the option "Add Mock To Activity". "Tests" tab has "File Selector" to select the Output File. Select the output file using File Selector.
 
 [[images/image7.jpg]]
+
 
 
 ## Running the Unit Tests in Business Studio
@@ -53,13 +57,16 @@ This section assumes you have already created the demo project with subprocess w
 
 [[images/image8.jpg]]
 
+
 2. This will now have converted the existing projects to Maven nature, added a new project called *.application.parent and created pom.xml files in all projects:
 
 [[images/image10.jpg]]
 
+
 3. Right click on the parent project and run the "test" goal
 
 [[images/image9.jpg]]
+
 
 ##  **Steps to Generate the Mock Output File**
 1. Run the application in debug mode from the Business studio.
@@ -68,6 +75,7 @@ This section assumes you have already created the demo project with subprocess w
 
 [[images/image11.jpg]]
 
+
 4. Paste the copied data into the XML file and add opening and closing tag for variables
 
 [[images/image12.jpg]]
@@ -75,6 +83,7 @@ This section assumes you have already created the demo project with subprocess w
 4. Multiple variables can have for services like Rest. So in Job Data, the output will be shown for multiple variables. In this case, append the file for each variable data.
 
 [[images/image13.jpg]]
+
 
 ## Limitations
 
