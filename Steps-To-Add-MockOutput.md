@@ -19,6 +19,9 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven
 •	Activity which we are mocking is in a sub-process which is under Unit testing.
 
 •   Activities to be mocked are in sub-process
+
+•   Generate the Valid Mock Output XML file. Please refer the Output File Generation section to generate the Mock Output file. 
+
  
 
 
