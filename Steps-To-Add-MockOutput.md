@@ -7,7 +7,7 @@
 This document provides steps for adding mocking support for BW activities in BusinessWorks 2.4.4 with the Maven Plugin.
 User can skip execution of activity(usually activities that are based on external service) whose process is under Unit Testing. Mocking support functionality is required mainly for the BW activities that are based or dependent on some external Cloud Service or Database systems which are eventually under Unit Testing. To execute Unit Testing successfully on processes that contain these BW activities, we need to mock these BW activities. Now a dummy output can be added to mock activities that can be used in Unit testing for successful execution. 
 
-BusinessWorks Mocking Feature doesn't support the main process – they only mock the activities from sub-processes.
+Currently, Mocking Feature doesn't support the main process – they only mock the activities from sub-processes.
 
 
 ## **Pre-requisites**
