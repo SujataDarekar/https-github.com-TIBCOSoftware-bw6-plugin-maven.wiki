@@ -44,7 +44,7 @@ This section assumes you have already created the demo project with subprocess w
 
 ## Running the Unit Tests in Business Studio
 
-1. In Business Studio, right-click on .application and choose Generate POM for Application.  Set Tibco Home as the TIBCO Home for your BW installation with no trailing slash, e.g. C:\tibco\bw651 for Windows.  Set BW Home as the relative path to the version-specific BW folder under TIBCO Home (with a leading slash and no trailing slash), e.g. \bw\6.5 for Windows.  Hit Finish:
+1. In Business Studio, right-click on .application and choose "Generate POM for Application".  Set Tibco Home as the TIBCO Home for your BW installation with no trailing slash, e.g. C:\tibco\bw651 for Windows.  Set BW Home as the relative path to the version-specific BW folder under TIBCO Home (with a leading slash and no trailing slash), e.g. \bw\6.5 for Windows.  Hit Finish:
 
 [[images/image8.jpg]]
 
