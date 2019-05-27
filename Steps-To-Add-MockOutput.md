@@ -18,9 +18,7 @@ https://maven.apache.org/download.cgi
 •	BusinessWorks Maven Plugin – follow instructions here:
 https://github.com/TIBCOSoftware/bw6-plugin-maven
 
-•	Activity which we are mocking is in a sub-process which is under Unit testing.
-
-•   Activities to be mocked are in sub-process
+•   Activities to be mock are in sub-process where sub-process is under Unit testing.
 
 •   Generate the Valid Mock Output XML file. Please refer the Output File Generation section to generate the Mock Output file. 
 
