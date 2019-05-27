@@ -44,11 +44,11 @@ This section assumes you have already created the demo project with subprocess w
 
 ## Running the Unit Tests in Business Studio
 
-1.In Business Studio, right-click on demo.application and choose Generate POM for Application.  Set Tibco Home as the TIBCO Home for your BW installation with no trailing slash, e.g. C:\tibco\bw650 for Windows.  Set BW Home as the relative path to the version-specific BW folder under TIBCO Home (with leading slash and no trailing slash), e.g. \bw\6.5 for Windows.  Hit Finish:
+1.In Business Studio, right-click on application and choose Generate POM for Application.  Set Tibco Home as the TIBCO Home for your BW installation with no trailing slash, e.g. C:\tibco\bw651 for Windows.  Set BW Home as the relative path to the version-specific BW folder under TIBCO Home (with leading slash and no trailing slash), e.g. \bw\6.5 for Windows.  Hit Finish:
 
 [[images/image8.jpg]]
 
-2.This will now have converted the existing projects to Maven nature, added a new project called demo.application.parent and created pom.xml files in all projects:
+2.This will now have converted the existing projects to Maven nature, added a new project called *.application.parent and created pom.xml files in all projects:
 
 [[images/image10.jpg]]
 
