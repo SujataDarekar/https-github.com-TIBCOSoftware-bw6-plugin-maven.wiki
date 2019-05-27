@@ -18,9 +18,9 @@ https://maven.apache.org/download.cgi
 •	BusinessWorks Maven Plugin – follow instructions here:
 https://github.com/TIBCOSoftware/bw6-plugin-maven
 
-•   Activities to be mock are in sub-process where sub-process is under Unit testing.
+•   Activities to be mocked are in sub-process where sub-process is under Unit testing.
 
-•   Generate the Valid Mock Output XML file. Please refer the Output File Generation section to generate the Mock Output file. 
+•   Generate valid Mock Output XML file. Please refer to the Output File Generation section to generate the Mock Output file. 
 
  
 
@@ -28,7 +28,7 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven
 
 ## Adding Mock Output to an Activity
 
-This section assumes you have already created the demo project with subprocess which has the activities to be mock.
+This section assumes that you have already created the demo project with subprocess which has the activities to be mocked.
 
 1. Right-click on module project and select New->Tests Folder. This will add the "Tests" folder in the module project.
 
@@ -40,12 +40,12 @@ This section assumes you have already created the demo project with subprocess w
 [[images/image2.jpg]]
 
 
-3. Right-click on the activity to mock and select the option "Add Mock To Activity". 
+3. Right-click on the activity to mock and select an option "Add Mock To Activity". 
 
 [[images/image6.jpg]]
 
 
-4. New "Tests" tab will get added after selecting the option "Add Mock To Activity". "Tests" tab has "File Selector" to select the Output File. Select the output file using File Selector.
+4. New "Tests" tab will get added after selecting above option. This tab has "File Selector" to select the Output File. Select the output file using File Selector.
 
 [[images/image7.jpg]]
 
@@ -58,19 +58,19 @@ This section assumes you have already created the demo project with subprocess w
 [[images/image8.jpg]]
 
 
-2. This will now have converted the existing projects to Maven nature, added a new project called *.application.parent and created pom.xml files in all projects:
+2. This will, now, convert the existing projects to Maven type and add a new project called *.application.parent and create pom.xml files in all projects:
 
 [[images/image10.jpg]]
 
 
-3. Right click on the parent project and run the "test" goal
+3. Right click on the parent project and run "test" goal
 
 [[images/image9.jpg]]
 
 
 ##  **Steps to Generate the Mock Output File**
 1. Run the application in debug mode from the Business studio.
-2. Select the "Output" tab from the Job Data for an activity we need to generate the mock output file 
+2. Select "Output" tab from the Job Data for an activity which we need to generate the mock output file for
 3. Right click on the activity Name in Output tab and copy the data by selecting the option "Copy Variables" as shown in below image:
 
 [[images/image11.jpg]]
@@ -80,7 +80,7 @@ This section assumes you have already created the demo project with subprocess w
 
 [[images/image12.jpg]]
 
-4. Multiple variables can have for services like Rest. So in Job Data, the output will be shown for multiple variables. In this case, append the file for each variable data.
+4. Services like REST and SOAP can have multiple variables. So in Job Data, the output will be shown for multiple variables. In this case, append the file for each variable data.
 
 [[images/image13.jpg]]
 
