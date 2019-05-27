@@ -32,7 +32,7 @@ This section assumes you have already created the demo project with subprocess w
 
 2. Right-click on the Tests folder for the demo project in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next:
 
-[[images/image1.png]]
+[[images/image2.jpg]]
 
 3. Right-click on the activity to mock and select the option "Add Mock To Activity". 
 
