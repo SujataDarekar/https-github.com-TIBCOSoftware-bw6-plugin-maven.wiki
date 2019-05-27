@@ -3,7 +3,7 @@
 ##  **Introduction**
 
 This document provides steps for adding mocking support for BW activities in BusinessWorks 2.4.4 with the Maven Plugin.
-User can skip execution of an activity(usually activities that are based on external service) whose process is under Unit Testing.  
+User can skip execution of activity(usually activities that are based on external service) whose process is under Unit Testing.  
 
 By design, BusinessWorks Mocking Feature doesn't support the main process – they only mock the activities from sub-processes.
 
@@ -25,35 +25,35 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven
 
 ## Adding Mocking to an Activity
 
-This section assumes you have already created the demo project with subprocess which have the activities to be mock.
+This section assumes you have already created the demo project with subprocess which has the activities to be mock.
 
-1. Right-click on module project and select New->Tests Folder. This will add Tests folder in module project.
+1. Right-click on module project and select New->Tests Folder. This will add the "Tests" folder in the module project.
 [[images/image1.png]]
 
 2. Right-click on the Tests folder for the demo project in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next:
 
 [[images/image1.png]]
 
-3. Right click on the activity to mock and select option "Add Mock To Activity". 
+3. Right-click on the activity to mock and select the option "Add Mock To Activity". 
 
 [[images/image6.jpg]]
 
-4. New Tests tab will get added after selection the option "Add Mock To Activity". Tests tab have file Selector to select the Output File. Select the output file using File Selector.
+4. New Tests tab will get added after selecting the option "Add Mock To Activity". Tests tab have file Selector to select the Output File. Select the output file using File Selector.
 [[images/image7.jpg]]
 
 
 ## Running the Unit Tests in Business Studio
 
-1.In Business Studio, right-click on .application and choose Generate POM for Application.  Set Tibco Home as the TIBCO Home for your BW installation with no trailing slash, e.g. C:\tibco\bw651 for Windows.  Set BW Home as the relative path to the version-specific BW folder under TIBCO Home (with leading slash and no trailing slash), e.g. \bw\6.5 for Windows.  Hit Finish:
+1. In Business Studio, right-click on .application and choose Generate POM for Application.  Set Tibco Home as the TIBCO Home for your BW installation with no trailing slash, e.g. C:\tibco\bw651 for Windows.  Set BW Home as the relative path to the version-specific BW folder under TIBCO Home (with a leading slash and no trailing slash), e.g. \bw\6.5 for Windows.  Hit Finish:
 
 [[images/image8.jpg]]
 
-2.This will now have converted the existing projects to Maven nature, added a new project called *.application.parent and created pom.xml files in all projects:
+2. This will now have converted the existing projects to Maven nature, added a new project called *.application.parent and created pom.xml files in all projects:
 
 [[images/image10.jpg]]
 
-3. Right click on parent project and run the "test" goal.
-[[images/image8.jpg]]
+3. Right click on the parent project and run the "test" goal.
+[[images/image9.jpg]]
 
 
 Note that the top-level process isn’t included in this list as it can’t be unit tested.  This could be used within CI tools such as Jenkins to ensure that a certain percentage of tests are covered in order to allow a build to proceed.
