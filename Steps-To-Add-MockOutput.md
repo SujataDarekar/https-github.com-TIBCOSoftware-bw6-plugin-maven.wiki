@@ -55,9 +55,6 @@ This section assumes you have already created the demo project with subprocess w
 3. Right click on the parent project and run the "test" goal.
 [[images/image9.jpg]]
 
-
-Note that the top-level process isn’t included in this list as it can’t be unit tested.  This could be used within CI tools such as Jenkins to ensure that a certain percentage of tests are covered in order to allow a build to proceed.
-
 ## Limitations
 
 * Only sub-processes can be used for unit testing – top-level processes aren’t supported
