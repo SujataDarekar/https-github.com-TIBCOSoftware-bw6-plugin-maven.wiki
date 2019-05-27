@@ -28,7 +28,7 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven
 This section assumes you have already created the demo project with subprocess which have the activities to be mock.
 
 1. Right-click on module project and select New->Tests Folder. This will add Tests folder in module project.
-[[images/image1.jpg.png]]
+[[images/image1.png]]
 
 2. Right-click on the Tests folder for the demo project in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next:
 
