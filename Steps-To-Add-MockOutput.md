@@ -38,7 +38,7 @@ This section assumes you have already created the demo project with subprocess w
 
 [[images/image6.jpg]]
 
-4. New Tests tab will get added after selecting the option "Add Mock To Activity". Tests tab have file Selector to select the Output File. Select the output file using File Selector.
+4. New "Tests" tab will get added after selecting the option "Add Mock To Activity". "Tests" tab has "File Selector" to select the Output File. Select the output file using File Selector.
 [[images/image7.jpg]]
 
 
