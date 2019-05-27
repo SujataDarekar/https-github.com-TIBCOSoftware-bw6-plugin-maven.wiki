@@ -30,7 +30,7 @@ This section assumes you have already created the demo project with subprocess w
 1. Right-click on module project and select New->Tests Folder. This will add the "Tests" folder in the module project.
 [[images/image1.png]]
 
-2. Right-click on the Tests folder for the demo project in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next:
+2. Right-click on the Tests folder in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next:
 
 [[images/image2.jpg]]
 
