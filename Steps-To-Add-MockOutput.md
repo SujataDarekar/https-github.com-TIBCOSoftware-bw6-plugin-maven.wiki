@@ -58,6 +58,18 @@ This section assumes you have already created the demo project with subprocess w
 3. Right click on the parent project and run the "test" goal.
 [[images/image9.jpg]]
 
+##  **Steps to Generate the Mock Output File**
+1. Run the application in debug mode from the Business studio.
+2. Select the "Output" tab from the Job Data for an activity we need to generate the mock output file 
+3. Right click on the activity Name in Output tab and copy the data by selecting the option "Copy Variables" as shown in below image:
+[[images/image11.jpg]]
+
+3. Paste the copied data into the XML file and add opening and closing tag for variables
+[[images/image12.jpg]]
+
+4. Multiple variables can have for services like Rest. So in Job Data, the output will be shown for multiple variables. In this case append the file for each variable data.
+[[images/image13.jpg]]
+
 ## Limitations
 
 * Only sub-processes can be used for unit testing – top-level processes aren’t supported
@@ -100,12 +112,11 @@ This section assumes you have already created the demo project with subprocess w
 3. site – generate the project’s site documentation, including unit test reports and test coverage reports
 4. test – run unit tests
 5. package – Build the BW ear file. Note that this also runs test, so don’t specify test if you’re including package
-6. deploy – deploy to target environment
+6. deploy – deploy to the target environment
 
 These goals are all part of the standard Maven Lifecycle.  More information on the Maven lifecycle is available here:
 https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
 •	Maven can be called from CI tools such as Jenkins
-
 
 
 
