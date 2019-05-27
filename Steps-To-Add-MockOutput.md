@@ -26,7 +26,7 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven
 
 
 
-## Adding Mocking to an Activity
+## Adding Mock Output to an Activity
 
 This section assumes you have already created the demo project with subprocess which has the activities to be mock.
 
