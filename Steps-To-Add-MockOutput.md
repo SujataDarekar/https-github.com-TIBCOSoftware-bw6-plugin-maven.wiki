@@ -91,40 +91,6 @@ This section assumes that you have already created the demo project with subproc
 * Process Starter and SignIn activities don't provide the Mocking Support.
 * BusinessWorks needs to be installed on the same server where the tests are to be run
 * Unit Tests can currently only be invoked via Maven
-* Mocking provided for following Businesswork Activities
-HTTP Palette
-   —Send HTTP Request
- JMS Palette (a valid JMS connection is required)
-   —JMS Request Reply
- FTP Palette
-   —FTP Get
-   —FTP Put
- JDBC Palette
-   —JDBC Query
-   —JDBC Call Procdeure
-   -JDBC Update
-   —SQL Direct
- General Activities Palette
-   —Mapper
-   —Call Process
- Parse Palette
-   —Parse Data
-   —Render Data
- XML Activities Palette
-   -Parse XML
-   —Render XML
- REST and JSON Palette
-   -Invoke Rest API
-   —Parse JSON
-   —Render JSON
- Invoke activity for REST Reference binding
- Invoke activity for SOAP Reference binding
-
-
-
-
-
-
 
 
 ***
